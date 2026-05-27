@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Library</title>
+
+  <link rel="stylesheet" href="index.css">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="logo">
+      📚
+    </div>
+
+    <nav>
+      <i class="fa-solid fa-book"></i>
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-solid fa-heart"></i>
+      <i class="fa-solid fa-user"></i>
+      <i class="fa-solid fa-gear"></i>
+    </nav>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+
+      <div class="nav-links">
+        <a href="#">Library</a>
+        <a href="#">Books</a>
+        <a href="#">Authors</a>
+      </div>
+
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search here">
+      </div>
+
+      <div class="top-icons">
+        <i class="fa-solid fa-bell"></i>
+        <i class="fa-solid fa-envelope"></i>
+
+        <div class="profile">
+          <img src="https://i.pravatar.cc/40" alt="">
+          <span>Nikhil</span>
+        </div>
+      </div>
+
+    </header>
+
+    <!-- CONTENT -->
+    <section class="content">
+
+      <!-- LEFT -->
+      <div class="left-section">
+
+        <h2>Previous Reading</h2>
+
+        <div class="book-row">
+
+          <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/10523338-L.jpg">
+            <p>Atomic Habits</p>
+          </div>
+
+          <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/11153223-L.jpg">
+            <p>Deep Work</p>
+          </div>
+
+          <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/10594765-L.jpg">
+            <p>Rich Dad Poor Dad</p>
+          </div>
+
+        </div>
+
+        <h2>Subjects</h2>
+
+        <div class="subjects">
+
+          <div class="subject-card">Science</div>
+          <div class="subject-card">Arts</div>
+          <div class="subject-card active">Cooking</div>
+          <div class="subject-card">Design</div>
+
+        </div>
+
+        <h2>New Books</h2>
+
+        <div class="book-row">
+
+          <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/8231856-L.jpg">
+            <p>Ikigai</p>
+          </div>
+
+          <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/10521270-L.jpg">
+            <p>The Psychology of Money</p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="right-section">
+
+        <h2>Popular Books</h2>
+
+        <div class="mini-books">
+
+          <img src="https://covers.openlibrary.org/b/id/10523338-M.jpg">
+          <img src="https://covers.openlibrary.org/b/id/11153223-M.jpg">
+          <img src="https://covers.openlibrary.org/b/id/8231856-M.jpg">
+
+        </div>
+
+        <h2>Authors</h2>
+
+        <div class="authors">
+
+          <div class="author-card">
+            <img src="https://i.pravatar.cc/50?img=1">
+            <p>James Clear</p>
+          </div>
+
+          <div class="author-card">
+            <img src="https://i.pravatar.cc/50?img=2">
+            <p>Mark Manson</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
